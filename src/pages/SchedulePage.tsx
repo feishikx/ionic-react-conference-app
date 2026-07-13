@@ -19,7 +19,7 @@ import {
   IonHeader,
   getConfig,
 } from '@ionic/react';
-import { options, search } from 'ionicons/icons';
+import { chevronForward, options, search } from 'ionicons/icons';
 
 import SessionList from '../components/SessionList';
 import SessionListFilter from '../components/SessionListFilter';
@@ -101,6 +101,18 @@ const SchedulePage: React.FC<SchedulePageProps> = ({
             {!ios && !showSearchbar && (
               <IonButton onClick={() => setShowSearchbar(true)}>
                 <IonIcon slot="icon-only" icon={search}></IonIcon>
+              </IonButton>
+            )}
+            {!showSearchbar && (
+              <IonButton
+                routerLink="/tabs/schedule-drawer"
+                routerDirection="forward"
+              >
+                {mode === 'ios' ? (
+                  'Drawer'
+                ) : (
+                  <IonIcon icon={chevronForward} slot="icon-only" />
+                )}
               </IonButton>
             )}
             {!showSearchbar && (
