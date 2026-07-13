@@ -16,6 +16,7 @@ import SessionDetail from './SessionDetail';
 import MapView from './MapView';
 import About from './About';
 import RouteDrawerDemo from './RouteDrawerDemo';
+import RouteDrawerDetail from './RouteDrawerDetail';
 
 interface MainTabsProps {}
 
@@ -36,6 +37,11 @@ const MainTabs: React.FC<MainTabsProps> = () => {
         <Route
           path="/tabs/schedule-drawer"
           component={RouteDrawerDemo}
+          exact={true}
+        />
+        <Route
+          path="/tabs/schedule-drawer/detail"
+          component={RouteDrawerDetail}
           exact={true}
         />
         <Route

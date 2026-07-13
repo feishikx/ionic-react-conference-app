@@ -101,6 +101,13 @@ const RouteDrawerDemo: React.FC = () => {
             </IonList>
 
             <div className="route-drawer-actions">
+              <IonButton
+                expand="block"
+                routerLink="/tabs/schedule-drawer/detail"
+                routerDirection="forward"
+              >
+                Open nested route drawer
+              </IonButton>
               <IonButton expand="block" onClick={dismiss}>
                 Apply and go back
               </IonButton>
